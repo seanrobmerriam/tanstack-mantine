@@ -6,6 +6,11 @@ main = ".output/server/index.mjs"
 compatibility_date = "2025-04-01"
 compatibility_flags = ["nodejs_compat"]
 
+# Serve the Worker at https://tanstack-mantine.<your-subdomain>.workers.dev,
+# and give each PR build its own preview URL.
+workers_dev = true
+preview_urls = true
+
 [assets]
 directory = ".output/public"
 binding = "ASSETS"
