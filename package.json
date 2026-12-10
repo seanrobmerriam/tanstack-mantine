@@ -7,7 +7,8 @@
 		"setup": "rm -rf node_modules && npm i && husky",
 		"dev": "vinxi dev --host",
 		"build": "vinxi build",
-		"start": "npm run build && npx wrangler pages dev ",
+		"start": "npm run build && npx wrangler dev",
+		"deploy": "npm run build && npx wrangler deploy",
 		"lint": "npx @biomejs/biome check --write"
 	},
 	"lint-staged": {

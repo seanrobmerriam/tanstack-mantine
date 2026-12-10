@@ -14,7 +14,7 @@ export default defineConfig({
 	// 	preset: 'node-server',
 	// },
 	server: {
-		preset: 'cloudflare-pages',
+		preset: 'cloudflare-module',
 		unenv: cloudflare,
 	},
 	vite: {
