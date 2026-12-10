@@ -1,4 +1,14 @@
-name = "your-cloudflare-project-name"
-pages_build_output_dir = "./dist"
+# Cloudflare Worker config. `npm run build` writes the server to .output/server
+# and static files to .output/public; `npx wrangler deploy` uploads both.
+# `name` must match the Worker name in the Cloudflare dashboard.
+name = "tanstack-mantine"
+main = ".output/server/index.mjs"
+compatibility_date = "2025-04-01"
 compatibility_flags = ["nodejs_compat"]
-compatibility_date = "2024-11-13"
+
+[assets]
+directory = ".output/public"
+binding = "ASSETS"
+
+[observability]
+enabled = true
